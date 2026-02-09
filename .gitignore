@@ -1,0 +1,13 @@
+# .gitignore
+*~
+~*
+*.elf
+*.exe
+*.dll
+*.o
+*.d
+*.bin
+*.hex
+*.map
+*.sym
+/bin/*
